@@ -41,7 +41,6 @@ nano ~/.codex/.env
 ```dotenv
 HTTP_PROXY=http://127.0.0.1:7890
 HTTPS_PROXY=http://127.0.0.1:7890
-NO_PROXY=localhost,127.0.0.1,::1
 ```
 
 4. 按 `⌘Q` 完全退出 ChatGPT 或 Codex，保持代理运行，从 Dock 或 Finder 重开并发送一条纯文本。Codex 开源实现包含读取该文件的逻辑，桌面客户端的代理行为随版本和网络而异。已有用户报告在配置 `.env` 后仍需保持 macOS 系统代理开启。仅写入 `~/.zshrc` 的变量也可能无法传给从 Dock 或 Finder 启动的应用。参见 [Codex 源代码](https://github.com/openai/codex/blob/main/codex-rs/arg0/src/lib.rs)、[系统代理复现报告](https://github.com/openai/codex/issues/47616)和 [Finder 启动复现报告](https://github.com/openai/codex/issues/30695)。
