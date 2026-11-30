@@ -29,6 +29,7 @@ NO_PROXY=localhost,127.0.0.1,::1
 
 1. 打开“系统设置 → 网络 → 当前网络 → 详细信息 → 代理”。若代理工具负责同步系统代理，先在工具内核对开关和端口。若你自行配置 HTTP 代理，使用“网页代理（HTTP）”和“安全网页代理（HTTPS）”，按工具提供的地址及端口填写。参见 [Apple 的 macOS 代理设置说明](https://support.apple.com/zh-cn/guide/mac-help/mchlp2591/mac)。
 2. 如果系统代理已配置，但 Work / Codex 仍失败，可以测试 `~/.codex/.env`。若明确设置了 `CODEX_HOME`，检查对应目录。默认路径可以在终端用以下命令打开编辑器，已有文件先备份。
+打开 Mac 终端，执行：
 
 ```sh
 mkdir -p ~/.codex
